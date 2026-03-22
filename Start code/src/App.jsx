@@ -1,13 +1,12 @@
-import Header from "./components/Header.jsx";
-import Game from "./components/Game.jsx";
+// src/App.jsx
+import React from "react";
+import Game from "./components/Game";
 
-function App() {
+export default function App() {
   return (
-    <div>
-      <Header gameName="Monster Slayer" />
+    <div className="App">
+      <h1>Monster Slayer</h1>
       <Game />
     </div>
   );
 }
-
-export default App;

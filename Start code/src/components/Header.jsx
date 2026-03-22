@@ -1,8 +1,8 @@
 import React from 'react';
 
-function Header({gameName}){
+function Header({gameName = "Monster Slayer"}){
     return (
-        <header>
+        <header className = "header">
             <h1>{gameName}</h1>
         </header>
     );
